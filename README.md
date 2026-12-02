@@ -11,9 +11,11 @@ I generally strive to implement the solutions myself to sharpen my problem-solvi
 | Day | Part 1 | Part 2 | Solution |
 |-----|--------|--------|----------|
 | 1   | ⭐     | ⭐     | [Python](python/day01.py) |
+| 2   | ⭐     | ⭐     | [Python](python/day02.py) |
 
 ## Running the Solutions
 
 ```bash
 python python/day01.py data/day01.txt
+python python/day02.py data/day02.txt
 ```
