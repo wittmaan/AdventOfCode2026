@@ -15,10 +15,5 @@ I generally strive to implement the solutions myself to sharpen my problem-solvi
 ## Running the Solutions
 
 ```bash
-# Run Python solutions
-cd python
-python day01.py
-
-# Run R solutions (if Rscript is on your PATH)
-Rscript R/day01.R
+python python/day01.py data/day01.txt
 ```

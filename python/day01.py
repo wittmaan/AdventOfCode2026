@@ -3,8 +3,7 @@ Advent of Code 2026 - Day 1
 """
 
 from collections import Counter
-from pathlib import Path
-import sys
+import fileinput
 
 
 SAMPLE = """\
@@ -57,35 +56,33 @@ def solve_part2(text: str) -> tuple[list[tuple[int, int]], int]:
     return three_least_common, result
 
 
-def read_input(input_file: Path) -> str:
-    """Read puzzle input from a file."""
-    return input_file.read_text(encoding="utf-8")
+def read_input() -> str:
+    """Read puzzle input using fileinput."""
+    return "\n".join(line.rstrip() for line in fileinput.input())
 
 
 def main() -> None:
     sample_most_common, sample_part1 = solve_part1(SAMPLE)
     assert sample_most_common == [(57, 6), (43, 5), (76, 4)]
     assert sample_part1 == 186276
-    print(f"Example Part 1: {sample_part1}")
+
+    # --- Part one ---
+    print(f"solution part1: {sample_part1}")
 
     sample_least_common, sample_part2 = solve_part2(SAMPLE)
     assert sample_least_common == [(55, 1), (45, 2), (78, 3)]
     assert sample_part2 == 193050
-    print(f"Example Part 2: {sample_part2}")
 
-    input_file = Path(__file__).resolve().parent.parent / "data" / "day01.txt"
-    try:
-        text = read_input(input_file)
-    except FileNotFoundError:
-        print(f"Input file not found: {input_file}", file=sys.stderr)
-        return
+    # --- Part two ---
+    print(f"solution part2: {sample_part2}")
 
-    most_common, part1 = solve_part1(text)
-    least_common, part2 = solve_part2(text)
-    print(f"Most common IDs: {most_common}")
-    print(f"Part 1: {part1}")
-    print(f"Least common IDs: {least_common}")
-    print(f"Part 2: {part2}")
+    text = read_input()
+
+    _, part1 = solve_part1(text)
+    _, part2 = solve_part2(text)
+    print(f"solution part1: {part1}")
+    print(f"solution part2: {part2}")
+
 
 if __name__ == "__main__":
     main()
