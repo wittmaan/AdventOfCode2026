@@ -12,10 +12,12 @@ I generally strive to implement the solutions myself to sharpen my problem-solvi
 |-----|--------|--------|----------|
 | 1   | ⭐     | ⭐     | [Python](python/day01.py) |
 | 2   | ⭐     | ⭐     | [Python](python/day02.py) |
+| 3   | ⭐     | ⭐     | [Python](python/day03.py) |
 
 ## Running the Solutions
 
 ```bash
 python python/day01.py data/day01.txt
 python python/day02.py data/day02.txt
+python python/day03.py data/day03.txt
 ```

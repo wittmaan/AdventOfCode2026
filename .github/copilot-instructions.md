@@ -17,6 +17,7 @@
 ## Python Conventions
 
 - Follow the formatting in `pyproject.toml`: use a 120-character Black line length.
+- Use `.env` for environment-specific configuration instead of hardcoding it in source code, and load it into the active environment before running code.
 - Prefer standard-library types and existing imports where practical.
 - Keep coordinate calculations explicit and filter grid coordinates before they are indexed.
 - Return sets or counts when uniqueness or totals are the puzzle objective.
