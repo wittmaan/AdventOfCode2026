@@ -8,9 +8,9 @@ I generally strive to implement the solutions myself to sharpen my problem-solvi
 
 ## Progress
 
-| Day | Part 1 | Part 2 | Solution |
-|-----|--------|--------|----------|
-| 1   | ⭐     | ⭐     | [Python](python/day01.py) |
+| Day | Part 1 | Part 2 | Solutions |
+|-----|--------|--------|-----------|
+| 1   | ⭐     | ⭐     | [Python](python/day01.py), [R](R/day01.R) |
 | 2   | ⭐     | ⭐     | [Python](python/day02.py) |
 | 3   | ⭐     | ⭐     | [Python](python/day03.py) |
 
@@ -20,4 +20,7 @@ I generally strive to implement the solutions myself to sharpen my problem-solvi
 python python/day01.py data/day01.txt
 python python/day02.py data/day02.txt
 python python/day03.py data/day03.txt
+
+cd R
+Rscript day01.R ../data/day01.txt
 ```
